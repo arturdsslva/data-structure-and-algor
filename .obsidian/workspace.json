@@ -1,0 +1,196 @@
+{
+  "main": {
+    "id": "f5d2f2232b2cc2ae",
+    "type": "split",
+    "children": [
+      {
+        "id": "275aa12c0b9f25a5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7747915275e4a7b2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "big-o/complexidade temporal.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "complexidade temporal"
+            }
+          }
+        ]
+      },
+      {
+        "id": "123a786438754a4c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c8d4b4f74661e47c",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Visualização em gráfico"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "389176fc8ce6ec66",
+    "type": "split",
+    "children": [
+      {
+        "id": "77fd468fa68d6df1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bbbb6dfdfb138cdc",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          },
+          {
+            "id": "24bd334a9839781d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "6848bfbac831f43d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "6ae76e05d5a441a9",
+    "type": "split",
+    "children": [
+      {
+        "id": "6b9863e390c708c0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3645b91dcd36ef57",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "big-o/complexidade temporal.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos para complexidade temporal"
+            }
+          },
+          {
+            "id": "41e8721f9fb37973",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "big-o/complexidade temporal.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída para complexidade temporal"
+            }
+          },
+          {
+            "id": "3a71b056e235fe19",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "0ea0530612827ada",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "big-o/complexidade temporal.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário de complexidade temporal"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false
+    }
+  },
+  "active": "bbbb6dfdfb138cdc",
+  "lastOpenFiles": [
+    "data-structure-and-algor-course",
+    "big-o/complexidade espacial.md",
+    "big-o/complexidade temporal.md",
+    "big-o/Big O Notation.md",
+    "big-o"
+  ]
+}
