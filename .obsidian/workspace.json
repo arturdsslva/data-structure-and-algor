@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "big-o/complexidade temporal.md",
+                "file": "hashmap.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "complexidade temporal"
+              "title": "hashmap"
             }
           }
         ]
@@ -34,7 +34,7 @@
               "type": "graph",
               "state": {},
               "icon": "lucide-git-fork",
-              "title": "Visualização em gráfico"
+              "title": "Graph view"
             }
           }
         ]
@@ -60,7 +60,7 @@
                 "autoReveal": false
               },
               "icon": "lucide-folder-closed",
-              "title": "Explorador de arquivos"
+              "title": "Files"
             }
           },
           {
@@ -176,21 +176,27 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Abrir a troca rápida": false,
-      "graph:Abrir visualização em gráfico": false,
-      "canvas:Criar novo canvas": false,
-      "daily-notes:Abrir a nota de hoje": false,
-      "templates:Inserir modelo": false,
-      "command-palette:Abrir paleta de comandos": false,
-      "bases:Criar nova base": false
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
     }
   },
-  "active": "bbbb6dfdfb138cdc",
+  "active": "7747915275e4a7b2",
   "lastOpenFiles": [
+    "arrays.md",
+    "queue.md",
+    "linked list.md",
+    "hashmap.md",
+    "Untitled.canvas",
+    "estrutura de dados/big-o/Big O Notation.md",
+    "estrutura de dados/big-o/complexidade temporal.md",
+    "estrutura de dados",
     "data-structure-and-algor-course",
-    "big-o/complexidade espacial.md",
-    "big-o/complexidade temporal.md",
-    "big-o/Big O Notation.md",
-    "big-o"
+    "estrutura de dados/big-o/complexidade espacial.md",
+    "estrutura de dados/big-o"
   ]
 }
