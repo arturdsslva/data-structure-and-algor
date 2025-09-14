@@ -1,0 +1,1 @@
+Um **array** (ou vetor) é uma estrutura de dados que armazena múltiplos valores em uma única variável, organizados em posições consecutivas de memória e acessíveis por um índice.
